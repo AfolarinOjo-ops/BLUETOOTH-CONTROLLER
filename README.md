@@ -31,7 +31,7 @@ A web-based remote control interface designed for a smart housing automation pro
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+   git clone https://afolarinojo-ops.github.io/BLUETOOTH-CONTROLLER/
    cd your-repo-name
    ```
 
