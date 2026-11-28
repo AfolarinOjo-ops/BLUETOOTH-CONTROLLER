@@ -29,8 +29,9 @@ A web-based remote control interface designed for a smart housing automation pro
 
 ## Viewing the Frontend Locally
 
+1. View the live interactive frontend here: **[Smart Home IoT Controller Demo]()**
 
-1. **Open in a browser:**
+2. **Open in a browser:**
    Double-click `bluetoothselect.html` or `manualcontrolpage.html` to view and interact with the UI directly in any modern web browser.
 
 *(Note: Navigation links between pages currently reference `manual-control.html` and `bluetooth.html`—if clicking between pages locally, rename the files accordingly or update the `href` attributes.)*
